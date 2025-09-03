@@ -10,9 +10,13 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['"PT Sans"', 'sans-serif'],
-        headline: ['"PT Sans"', 'sans-serif'],
+        body: ['"Poppins"', 'sans-serif'],
+        headline: ['"Roboto Mono"', 'monospace'],
         code: ['monospace'],
+      },
+      fontWeight: {
+        body: '800',
+        headline: '700',
       },
       colors: {
         background: 'hsl(var(--background))',
