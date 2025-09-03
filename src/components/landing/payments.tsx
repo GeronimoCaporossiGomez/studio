@@ -2,15 +2,15 @@ import Image from "next/image";
 
 export function Payments() {
   const partners = [
-    { name: "Partner 1", color: "bg-yellow-200" },
-    { name: "Partner 2", color: "bg-yellow-200" },
-    { name: "Partner 3", color: "bg-yellow-200" },
-    { name: "Partner 4", color: "bg-yellow-200" },
+    { name: "Partner 1", src: "/images/GC.png", hint: "commerce logo" },
+    { name: "Partner 2", src: "/images/GC.png", hint: "commerce logo" },
+    { name: "Partner 3", src: "/images/GC.png", hint: "commerce logo" },
+    { name: "Partner 4", src: "/images/GC.png", hint: "commerce logo" },
   ];
 
   const paymentMethods = [
-    { name: "Mercado Pago", src: "/images/mercadopago.png", hint: "mercadopago logo" },
-    { name: "Uala", src: "/images/uala.png", hint: "uala logo" },
+    { name: "Mercado Pago", src: "/images/3.png", hint: "mercadopago logo" },
+    { name: "Uala", src: "/images/image 4.png", hint: "uala logo" },
   ];
 
   return (
@@ -22,7 +22,16 @@ export function Payments() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 w-full max-w-4xl">
             {partners.map((partner) => (
-              <div key={partner.name} className={`h-24 rounded-lg border-2 border-black shadow-[4px_4px_0px_#000] ${partner.color}`} />
+              <div key={partner.name} className="bg-yellow-200 h-24 rounded-lg border-2 border-black shadow-[4px_4px_0px_#000] flex items-center justify-center p-2">
+                <Image
+                  src={partner.src}
+                  alt={partner.name}
+                  width={150}
+                  height={80}
+                  data-ai-hint={partner.hint}
+                  className="object-contain h-full w-auto"
+                />
+              </div>
             ))}
           </div>
           <div className="space-y-4 pt-12">
