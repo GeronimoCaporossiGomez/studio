@@ -9,7 +9,7 @@ export function Payments() {
   ];
 
   const paymentMethods = [
-    { name: "Mercado Pago", src: "/images/3.png", hint: "mercadopago logo" },
+    { name: "Mercado Pago", src: "/images/image 3.png", hint: "mercadopago logo" },
     { name: "Uala", src: "/images/image 4.png", hint: "uala logo" },
   ];
 
